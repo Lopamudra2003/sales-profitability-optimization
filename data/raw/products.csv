@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price_usd,unit_cost_usd
+P001,Monitor,Technology,249,141.51
+P002,Keyboard,Technology,59,40.87
+P003,Mouse,Technology,35,22.62
+P004,Headphones,Technology,89,55.18
+P005,Webcam,Technology,69,42.49
+P006,SSD,Technology,119,87.28
+P007,Desk,Furniture,310,236.96
+P008,Office Chair,Furniture,225,127.77
+P009,Bookcase,Furniture,165,114.88
+P010,Cabinet,Furniture,195,117.11
+P011,Table,Furniture,280,218.7
+P012,Standing Desk,Furniture,480,368.81
+P013,Notebook Pack,Office Supplies,18,12.45
+P014,Printer Paper,Office Supplies,24,17.36
+P015,Pen Set,Office Supplies,12,7.91
+P016,Binder Set,Office Supplies,16,11.89
+P017,Desk Organizer,Office Supplies,32,20.51
+P018,Labels,Office Supplies,14,8.56
+P019,Laptop Bag,Accessories,65,38.68
+P020,USB Hub,Accessories,49,28.47
+P021,Power Bank,Accessories,55,36.41
+P022,Cable Kit,Accessories,20,12.73
+P023,Tablet Case,Accessories,29,20.27
+P024,Travel Adapter,Accessories,38,19.89
