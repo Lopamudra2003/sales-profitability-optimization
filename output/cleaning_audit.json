@@ -1,0 +1,8 @@
+{
+  "raw_sales_rows": 60112,
+  "duplicate_line_ids_removed": 100,
+  "missing_channels_filled": 321,
+  "invalid_sales_rows_removed": 8,
+  "unmatched_lookup_rows_removed": 4,
+  "clean_rows": 60000
+}

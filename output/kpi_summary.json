@@ -1,0 +1,13 @@
+{
+  "quantity": 125319.0,
+  "gross_sales_usd": 13809420.0,
+  "net_revenue_usd": 10797247.18,
+  "cost_usd": 9423066.46,
+  "gross_profit_usd": 1374180.72,
+  "policy_revenue_usd": 12269598.31,
+  "revenue_leakage_usd": 1472351.13,
+  "over_discount_flag": 31915.0,
+  "sales_lines": 60000,
+  "profit_margin_pct": 12.7271,
+  "revenue_leakage_pct": 12.0
+}

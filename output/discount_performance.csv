@@ -1,0 +1,3 @@
+quantity,gross_sales_usd,net_revenue_usd,cost_usd,gross_profit_usd,policy_revenue_usd,revenue_leakage_usd,over_discount_flag,sales_lines,profit_margin_pct,revenue_leakage_pct
+58443,6365594.0,5904991.32,4335287.55,1569703.77,5904991.32,0.0,0,28085,26.5827,0.0
+66876,7443826.0,4892255.86,5087778.91,-195523.05,6364606.99,1472351.13,31915,31915,-3.9966,23.1334
